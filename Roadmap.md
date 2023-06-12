@@ -1,0 +1,11 @@
+## features
+- http server
+- dns client
+- dns server
+- websocket client
+- websocket server
+- setting payload
+- tcpdump
+- test connectivity before start
+- tps: easy to test throughput
+- more client IPs
