@@ -10,3 +10,4 @@
 - tps: easy to test throughput
 - more client IPs
 - simplify statistical output
+- custom traffic load
