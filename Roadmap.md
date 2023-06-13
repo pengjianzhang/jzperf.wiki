@@ -9,3 +9,4 @@
 - test connectivity before start
 - tps: easy to test throughput
 - more client IPs
+- simplify statistical output
