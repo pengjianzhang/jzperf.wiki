@@ -9,5 +9,5 @@
 - test connectivity before start
 - tps: easy to test throughput
 - more client IPs
-- simplify statistical output
+- simplify statistical output, using shortcut keys to control output
 - custom traffic load
